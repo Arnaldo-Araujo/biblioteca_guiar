@@ -68,3 +68,4 @@ android/build_log.txt
 **/.vscode/
 antigravity.config.json
 **/backend_quarkus/
+/docs/
